@@ -1,22 +1,17 @@
 Ab agar apni babe bol de ki "Aaj toh maine khana hi nahi khaya tha," toh ho sakta hai babu ko yaad ho ki 15 tareekh ko babe gussa thi, isliye usne khana nahi khaya tha. Ye ek rare event tha, aur isi wajah se ye context memory mein store ho gaya.
-
 Is type ke events bhi context mein store hote hain. Farak nahi padta ki aap apne model (GPT, Claude, etc.) se directly chat kar rahe ho ya kisi AI agent se jo us context memory ka access rakhta ho.
-
 Iske baad aati hai Long-Term Memory. Yahan apna babu itna babe pe focused hai, full lattu, ki use babe ke alawa duniya mein aur koi hai bhi ya nahi, usse farak hi nahi padta. 😄
-
 AI agents mein bhi hum isi tarah long-term context manage karte hain, taaki system user ke important preferences, habits aur past interactions ko yaad rakh sake. Isse agent har baar fast, personalized aur sabse relevant answer de pata hai.
 
 
 Privacy and Security: Context and memory raise important privacy considerations around what user information should be stored, how long context should be retained, who has access to conversation history, and how to balance personalization with privacy.
 
 1. Design Clear Context Boundaries: Define what constitutes a session and when context should reset. This prevents context overflow and maintains relevant information.
-
 2. Implement Context Summarization: For long interactions, periodically summarize context to maintain essential information while reducing token usage.
-
 3. Use Retrieval-Augmented Generation (RAG): Instead of stuffing everything into the context window, use RAG to retrieve relevant information from external knowledge bases as needed.
-
 4. Prioritize Recent and Relevant Information: Weight recent messages and task-relevant details more heavily in the active context.
-
 5. Balance Personalization and Privacy: Implement clear data retention policies and give users control over their stored context and memory.
 
 Basic_contaxt :- https://www.elvex.com/blog/what-is-context-in-ai#hardware-advances-for-context-processing
+
+Lost in Middle :-https://arxiv.org/abs/2307.03172(how LLM Lost token in the meddile of contaxt)The main problem with long context is that LLMs cannot process long contexts with consistent accuracy. They often lose focus on the information in the middle of the context. Instead, they tend to pay more attention to the beginning and the end of the context. As a result, most inaccuracies or missed information are found in the middle portion of the context you have provided.
