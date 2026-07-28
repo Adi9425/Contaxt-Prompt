@@ -1,0 +1,43 @@
+Representational Substrate = Where does the memory live?
+
+This is simply the format in which the agent stores memory.
+
+Context Text → Like keeping everything in your head. Easy, but you forget when it gets full.
+Vector Database → Like Google Search for memories. It finds similar information ("Have I seen something like this before?"), but doesn't understand relationships.
+Structured Database (SQL/Knowledge Graph) → Like an organized notebook with tables and links. It can answer questions like "Which API failed last week?" or "What caused this error?"
+Executable Repository → Instead of storing information, it stores skills (code, functions, workflows) that the agent can directly execute instead of recreating them.
+Hybrid Memory → Real AI agents use all of the above together because each solves a different problem.
+
+In one sentence: Representational substrate answers "Where and in what form should I store this memory?"
+
+
+2. Control Policy = Who decides how memory is managed?
+
+Once memory exists, someone has to decide:
+
+Should I save this?
+Should I retrieve it?
+Should I summarize it?
+Should I delete it?
+
+There are three ways:
+
+Heuristic Control → Humans decide using fixed rules. Example: "Always save every 10 messages" or "Retrieve the top 5 similar memories."
+Prompted Self-Control → The LLM decides. It has tools like save_memory() and search_memory(), and chooses when to use them based on the conversation.
+Learned Control → The AI learns by training (RL). Instead of following rules, it learns the best memory strategy from experience, such as summarizing before the context is full or only saving important facts.
+
+In one sentence: Control policy answers "Who decides when to store, retrieve, update, or forget memory?"
+
+
+Agent Memory
+
+An agent has three components:
+
+1.A harness that drives repeated calls to a model, facilitates tool calls, and manages state.
+2.A model that takes context and returns completions.
+3.State that includes both the current context window and additional information outside context: conversation history, files, databases, memory.
+
+The critical moment in an agent’s context lifecycle is compaction, when the harness decides to shorten context to stay within a model's limits or to avoid context rot.
+
+Compaction:-Compaction is a memory management technique that resolves external fragmentation by shuffling occupied memory blocks
+

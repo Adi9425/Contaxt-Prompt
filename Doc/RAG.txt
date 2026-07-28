@@ -1,0 +1,10 @@
+Retrieval-Augmented Generation
+
+Retrieval-Augmented Generation (RAG) is an AI framework that improves Large Language Model (LLM) responses by fetching relevant data from external knowledge bases before generating an answer. Instead of relying solely on static training data, RAG grounds the model in authoritative, up-to-date facts, significantly reducing hallucinations and specialized knowledge gaps
+
+Here are some top Considerations for Building Production-Grade RAG
+
+Decoupling chunks used for retrieval vs. chunks used for synthesis
+Structured Retrieval for Larger Document Sets
+Dynamically Retrieve Chunks Depending on your Task
+Optimize context embeddings

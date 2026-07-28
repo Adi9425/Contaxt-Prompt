@@ -1,0 +1,5 @@
+                                        Tokenization                                               
+
+Tokenization is the process of breaking text into small pieces called tokens before an LLM processes it.
+
+Tokenization algorithms: Byte pair encoding (BPE), Unigram, and WordPiece.
